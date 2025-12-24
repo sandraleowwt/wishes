@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Wish for 2026</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+
+    <!-- Animated doodles -->
+    <svg class="doodle doodle-lotus1" viewBox="0 0 100 100">
+        <path d="M50 80 Q30 70, 20 50 Q30 30, 50 20 Q70 30, 80 50 Q70 70, 50 80 M50 20 L50 80 M35 35 Q50 45, 65 35 M35 65 Q50 55, 65 65" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+    <svg class="doodle doodle-lotus2" viewBox="0 0 100 100">
+        <ellipse cx="50" cy="50" rx="25" ry="15" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M35 50 Q50 30, 65 50 M30 55 Q50 40, 70 55 M25 60 Q50 50, 75 60" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+    <svg class="doodle doodle-koi1" viewBox="0 0 120 60">
+        <path d="M10 30 Q30 20, 50 30 Q70 40, 90 30 L85 35 Q75 42, 60 35 Q45 28, 30 35 L10 30 M90 30 L100 25 L95 30 L100 35 Z M50 30 Q48 25, 50 20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+    <svg class="doodle doodle-koi2" viewBox="0 0 120 60">
+        <path d="M110 30 Q90 20, 70 30 Q50 40, 30 30 L35 35 Q45 42, 60 35 Q75 28, 90 35 L110 30 M30 30 L20 25 L25 30 L20 35 Z M70 30 Q72 25, 70 20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+    <svg class="doodle doodle-lilypad" viewBox="0 0 100 100">
+        <ellipse cx="50" cy="50" rx="40" ry="30" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M50 20 L50 50 M50 50 L80 40" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+    <svg class="doodle doodle-ripple" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="15" fill="none" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+        <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+        <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+    </svg>
+    <svg class="doodle doodle-leaf" viewBox="0 0 100 100">
+        <path d="M50 10 Q70 30, 70 50 Q70 70, 50 90 Q30 70, 30 50 Q30 30, 50 10 M50 10 Q50 50, 50 90" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+
+    <div class="container">
+        <!-- Input Screen -->
+        <div class="screen active" id="input-screen">
+            <div class="content">
+                <h1 class="title">A WISH FOR 2026</h1>
+                <p class="subtitle">choose three words that speak to your soul</p>
+
+                <div class="word-grid" id="word-grid">
+                    <!-- Words will be populated by JavaScript -->
+                </div>
+
+                <div class="selected-words" id="selected-words">
+                    <p class="selection-label">your chosen words</p>
+                    <div class="word-tags" id="word-tags"></div>
+                </div>
+
+                <button id="start-btn" class="cta-button" disabled>RECEIVE YOUR WISH</button>
+            </div>
+        </div>
+
+        <!-- Slide 1: Reflection -->
+        <div class="screen" id="slide-1">
+            <div class="content">
+                <h2 class="slide-title">in seeking...</h2>
+                <div class="reflection-card">
+                    <p class="reflection-text" id="reflection-text"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Wisdom -->
+        <div class="screen" id="slide-2">
+            <div class="content">
+                <h2 class="slide-title">a truth to ponder</h2>
+                <div class="wisdom-card">
+                    <svg class="quote-mark" viewBox="0 0 100 100">
+                        <path d="M20 50 Q20 20, 40 20 L40 50 Q40 65, 25 65 Q10 65, 10 50 Q10 35, 20 35 M60 50 Q60 20, 80 20 L80 50 Q80 65, 65 65 Q50 65, 50 50 Q50 35, 60 35" fill="currentColor" opacity="0.2"/>
+                    </svg>
+                    <p class="wisdom-text" id="wisdom-text"></p>
+                    <p class="wisdom-author" id="wisdom-author"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Final Wish -->
+        <div class="screen" id="slide-3">
+            <div class="content">
+                <h2 class="slide-title">for you, in 2026</h2>
+                <div class="wish-card">
+                    <div class="wish-content">
+                        <p class="wish-text" id="wish-text"></p>
+                        <div class="wish-footer">
+                            <p class="blessing">may this year bring you closer to yourself</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="action-buttons">
+                    <button id="share-btn" class="cta-button">SHARE</button>
+                    <button id="restart-btn" class="secondary-button">BEGIN AGAIN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
